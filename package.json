@@ -9,7 +9,7 @@
     "dev": "tsx src/mcp-server.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@tastytrade/api": "^6.0.1",
     "axios": "^1.22.0",
     "express": "^5.3.0",
